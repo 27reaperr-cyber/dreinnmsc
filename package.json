@@ -1,0 +1,18 @@
+{
+  "name": "reelify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Музыкальный Telegram Mini App + бот в одном файле (YouTube Music, синхронизированный текст, рецензии, плейлисты, админ-панель)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "better-sqlite3": "^11.8.1",
+    "ytmusic-api": "^5.3.1"
+  }
+}
